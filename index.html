@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section class="image-section"></section>
+        <section class="register-section">
+            <div class="form-container">
+                <h1>Login</h1>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <input required type="text" name="firstname" autocomplete="off" class="input" id="loginName">
+                        <label class="user-label">First Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input required type="password" name="password" autocomplete="off" class="input" id="loginPassword">
+                        <label class="user-label">Password</label>
+                    </div>
+                    <button type="submit">Login</button>
+                    <p class="login-text">
+                        Don't have an account?
+                        <a href="register.html">Registration</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

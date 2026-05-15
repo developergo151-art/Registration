@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section class="image-section"></section>
+        <section class="register-section">
+            <div class="form-container">
+                <h1>Registration</h1>
+                <form id="registerForm">
+                    <div class="input-group">
+                        <input required type="text" name="firstname" autocomplete="off" class="input" id="regName">
+                        <label class="user-label">Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input required type="email" name="email" autocomplete="off" class="input" id="regEmail">
+                        <label class="user-label">Email</label>
+                    </div>
+                    <div class="input-group">
+                        <input required type="password" name="password" autocomplete="off" class="input" id="regPassword">
+                        <label class="user-label">Password</label>
+                    </div>
+                    <div class="input-group">
+                        <input required type="password" name="confirm_password" autocomplete="off" class="input" id="regConfirmPassword">
+                        <label class="user-label">Confirm Password</label>
+                    </div>
+                    <button type="submit">Registration</button>
+                    <p class="login-text">
+                        Already have an account?
+                        <a href="index.html">Login</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
